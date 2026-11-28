@@ -13,65 +13,65 @@
 theme[main_bg]=""
 
 # Main text color
-theme[main_fg]="#e6e1e6"
+theme[main_fg]="#ebe1d8"
 
 # Title color for boxes
-theme[title]="#cfbdfe"
+theme[title]="#f2bd73"
 
 # Highlight color for keyboard shortcuts
-theme[hi_fg]="#ccc2df"
+theme[hi_fg]="#dfc29f"
 
 # Background color of selected item in processes box
-theme[selected_bg]="#cfbdfe"
+theme[selected_bg]="#f2bd73"
 
 # Foreground color of selected item in processes box
-theme[selected_fg]="#36265d"
+theme[selected_fg]="#452b00"
 
 # Color of inactive/disabled text
-theme[inactive_fg]="#cac4d0"
+theme[inactive_fg]="#d3c4b4"
 
 # Misc colors for processes box including mini cpu graphs, details memory graph and details status text
-theme[proc_misc]="#fdb0d5"
+theme[proc_misc]="#c1cd81"
 
 # Cpu box outline color
-theme[cpu_box]="#948f9a"
+theme[cpu_box]="#9c8f80"
 
 # Memory/disks box outline color
-theme[mem_box]="#948f9a"
+theme[mem_box]="#9c8f80"
 
 # Net up/down box outline color
-theme[net_box]="#948f9a"
+theme[net_box]="#9c8f80"
 
 # Processes box outline color
-theme[proc_box]="#948f9a"
+theme[proc_box]="#9c8f80"
 
 # Box divider line and small boxes line color
-theme[div_line]="#49454f"
+theme[div_line]="#4f4539"
 
 # Temperature graph colors
-theme[temp_start]="#ccc2df"
-theme[temp_mid]="#cfbdfe"
+theme[temp_start]="#dfc29f"
+theme[temp_mid]="#f2bd73"
 theme[temp_end]="#ffb4ab"
 
 # CPU graph colors
-theme[cpu_start]="#ccc2df"
-theme[cpu_mid]="#cfbdfe"
+theme[cpu_start]="#dfc29f"
+theme[cpu_mid]="#f2bd73"
 theme[cpu_end]="#ffb4ab"
 
 # Mem/Disk free meter
-theme[free_start]="#ccc2df"
+theme[free_start]="#dfc29f"
 theme[free_mid]=""
-theme[free_end]="#4a435b"
+theme[free_end]="#574328"
 
 # Mem/Disk cached meter
-theme[cached_start]="#fdb0d5"
+theme[cached_start]="#c1cd81"
 theme[cached_mid]=""
-theme[cached_end]="#975778"
+theme[cached_end]="#8b9751"
 
 # Mem/Disk available meter
-theme[available_start]="#cfbdfe"
+theme[available_start]="#f2bd73"
 theme[available_mid]=""
-theme[available_end]="#72629d"
+theme[available_end]="#b78844"
 
 # Mem/Disk used meter
 theme[used_start]="#ffb4ab"
@@ -79,11 +79,11 @@ theme[used_mid]=""
 theme[used_end]="#93000a"
 
 # Download graph colors
-theme[download_start]="#ccc2df"
-theme[download_mid]="#cfbdfe"
-theme[download_end]="#fdb0d5"
+theme[download_start]="#dfc29f"
+theme[download_mid]="#f2bd73"
+theme[download_end]="#c1cd81"
 
 # Upload graph colors
-theme[upload_start]="#ccc2df"
-theme[upload_mid]="#cfbdfe"
-theme[upload_end]="#fdb0d5"
+theme[upload_start]="#dfc29f"
+theme[upload_mid]="#f2bd73"
+theme[upload_end]="#c1cd81"

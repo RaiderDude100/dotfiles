@@ -5,10 +5,19 @@ set -o nounset
 set -o pipefail
 
 # ----- Helpers -----
+strip_ansi() {
+    sed -E 's/\x1B\[[0-9;]*[A-Za-z]//g'
+}
+
 json_escape() {
-    local esc="${1//\\/\\\\}"
+    local str="$1"
+    # Strip ASCII control characters except newline (\n / 012) and tab (\t / 011)
+    str="$(printf "%s" "$str" | tr -d '\000-\010\013\014\016-\037\177')"
+
+    local esc="${str//\\/\\\\}"
     esc="${esc//\"/\\\"}"
     esc="${esc//$'\n'/\\n}"
+    esc="${esc//$'\t'/\\t}"
     printf "%s" "$esc"
 }
 
@@ -28,19 +37,19 @@ safe_run() {
 
 # ----- Collect pacman updates -----
 pacman_list="$(safe_run checkupdates)"
-pacman_clean="$(printf "%s\n" "$pacman_list" | sed '/^[[:space:]]*$/d')"
+pacman_clean="$(printf "%s\n" "$pacman_list" | strip_ansi | sed '/^[[:space:]]*$/d')"
 pacman_count="$(printf "%s\n" "$pacman_clean" | grep -cve '^[[:space:]]*$' || true)"
 pacman_count="${pacman_count:-0}"
 
 # ----- Collect flatpak updates -----
 flatpak_list="$(safe_run flatpak remote-ls --updates)"
-flatpak_clean="$(printf "%s\n" "$flatpak_list" | sed '/^[[:space:]]*$/d')"
+flatpak_clean="$(printf "%s\n" "$flatpak_list" | strip_ansi | sed '/^[[:space:]]*$/d')"
 flatpak_count="$(printf "%s\n" "$flatpak_clean" | grep -cve '^[[:space:]]*$' || true)"
 flatpak_count="${flatpak_count:-0}"
 
 # ----- Collect AUR updates -----
 aur_list="$(safe_run yay -Qua)"
-aur_clean="$(printf "%s\n" "$aur_list" | sed '/^[[:space:]]*$/d')"
+aur_clean="$(printf "%s\n" "$aur_list" | strip_ansi | sed '/^[[:space:]]*$/d')"
 aur_count="$(printf "%s\n" "$aur_clean" | grep -cve '^[[:space:]]*$' || true)"
 aur_count="${aur_count:-0}"
 
@@ -80,4 +89,3 @@ json_class=$(json_escape "$cls")
 # ----- Output JSON -----
 printf '{"text":"%s","tooltip":"%s","class":"%s"}\n' \
     "$json_text" "$json_tooltip" "$json_class"
-

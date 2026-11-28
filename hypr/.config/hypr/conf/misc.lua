@@ -6,10 +6,12 @@ hl.config({
         font_family = "JetBrains Mono Nerd Font",
         focus_on_activate = true,
         exit_window_retains_fullscreen = false,
-        initial_workspace_tracking = 1
+        initial_workspace_tracking = 1,
+        vrr = 1,
     },
     render = {
         new_render_scheduling = false,
+        direct_scanout = 1
     },
     group = {
         groupbar = {

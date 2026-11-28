@@ -2,7 +2,7 @@
 
 background-color=#00000033
 text-color=#ffffffff
-border-color=#ccc2df
+border-color=#dfc29f
 # Per-mode settings
 
 [mode=do-not-disturb]

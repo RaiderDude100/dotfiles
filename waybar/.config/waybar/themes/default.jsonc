@@ -57,19 +57,19 @@
 	"format": "{player_icon} {title}",
 	"format-paused": "{status_icon} {title}",
 	"player-icons": {
-		"default": "▶"
+		"default": "⏸"
 	},
 	"status-icons": {
-		"paused": "⏸"
+		"paused": "▶"
 	},
-    "dynamic-len": 20,
+    "max-length": 20,
     "tooltip-format": "Artist: {artist}\nTitle: {title}\nAlbum: {album}\nLength: {length}",
     "ignored-players": ["firefox","chromium","brave-browser","helium-browser"]
   },
   "pulseaudio": {
       "format": "{icon} {volume}%",
       "format-bluetooth": "{icon}󰂯 {volume}%",
-      "format-muted": "󰝟",
+      "format-muted": "",
       "format-icons": {
           "headphone": "󰋋",
           "headphone-muted": "󰟎",
@@ -80,7 +80,7 @@
           "phone-muted": "󰷯",
           "portable": "󰏲",
           "car": "",
-          "default": ["󰕿","󰖀", "󰕾"]
+          "default": ["","", ""]
       },
       "scroll-step": 1,
       "on-click": "pavucontrol"

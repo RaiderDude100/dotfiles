@@ -2,7 +2,7 @@
 # Matugen GTK2 Template
 # =====================
 
-gtk-color-scheme = "base_color:#141317\nbg_color:#211f23\nfg_color:#cfbdfe\ntext_color:#cfbdfe\nselected_bg_color:#65558f\nselected_fg_color:#141317\ntooltip_bg_color:#141317\ntooltip_fg_color:#cfbdfe"
+gtk-color-scheme = "base_color:#17130e\nbg_color:#231f1a\nfg_color:#f2bd73\ntext_color:#f2bd73\nselected_bg_color:#7e5716\nselected_fg_color:#17130e\ntooltip_bg_color:#17130e\ntooltip_fg_color:#f2bd73"
 
 style "default" {
     xthickness = 1

@@ -4,12 +4,12 @@ VOL=$(pactl get-sink-volume @DEFAULT_SINK@ | awk '{print $5}' | head -n1 | tr -d
 MUTE=$(pactl get-sink-mute @DEFAULT_SINK@ | awk '{print $2}')
 
 if [[ "$MUTE" == "yes" ]]; then
-  ICON="󰝟"
+  ICON=""
   TEXT="Muted"
 else
-  if (( VOL < 20 )); then
+  if (( VOL < 33 )); then
     ICON=""
-  elif (( VOL < 70 )); then
+  elif (( VOL < 66 )); then
     ICON=""
   else
     ICON=""
