@@ -1,8 +1,8 @@
 # Material You colors
 
-background-color=#17130e
-text-color=#f2bd73
-border-color=#dfc29f
+background-color=#101415
+text-color=#86d2df
+border-color=#afccd1
 # Per-mode settings
 
 [mode=do-not-disturb]

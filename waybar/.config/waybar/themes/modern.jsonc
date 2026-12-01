@@ -51,7 +51,7 @@
   "pulseaudio": {
       "format": "{icon}",
       "format-bluetooth": "{icon}󰂯",
-      "format-muted": "󰝟",
+      "format-muted": "",
       "format-icons": {
           "headphone": "󰋋",
           "headphone-muted": "󰟎",
@@ -62,7 +62,7 @@
           "phone-muted": "󰷯",
           "portable": "󰏲",
           "car": "",
-          "default": ["󰕿","󰖀", "󰕾"]
+          "default": ["","", ""]
       },
       "scroll-step": 1,
       "on-click": "pavucontrol"
