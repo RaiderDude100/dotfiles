@@ -4,7 +4,7 @@ import = ["colors-matugen.toml"]
 [window]
 padding = { x = 16, y = 16 }
 decorations = "None"
-opacity = 0.6
+opacity = 0
 
 [font]
 normal = { family = "JetBrains Mono Nerd Font Mono" }
