@@ -1,7 +1,7 @@
 -- DEFAULT APPS --
 
 local terminal = "$(cat ~/.config/hypr/vars/terminal)"
-local file_manager = "nemo"
+local file_manager = "luciole"
 local menu = "$(cat ~/.config/hypr/vars/launcher)"
 local browser = "helium-browser"
 local browser_alt = "helium-browser --incognito"
@@ -27,7 +27,7 @@ hl.bind("SUPER + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind("SUPER + Z", hl.dsp.exec_cmd(ide))
 hl.bind("SUPER + ESCAPE", hl.dsp.exec_cmd(task_manager))
 hl.bind("SUPER + C", hl.dsp.exec_cmd("nwg-clipman -w"))
-hl.bind("SUPER + O", hl.dsp.exec_cmd(terminal .. " -e opencode"))
+hl.bind("SUPER + SHIFT + F23", hl.dsp.exec_cmd(terminal .. " -e opencode"))
 hl.bind("SUPER + V", hl.dsp.exec_cmd(editor))
 hl.bind("SUPER + P", hl.dsp.exec_cmd("nwg-dislpays"))
 

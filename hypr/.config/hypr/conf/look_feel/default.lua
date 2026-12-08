@@ -40,7 +40,7 @@ hl.config({
             enabled  = true,
             size     = 1,
             passes   = 3,
-            vibrancy = 0.5,
+            vibrancy = 0,
             variant = "kawase",
         },
     },

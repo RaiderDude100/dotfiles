@@ -1,11 +1,11 @@
 #!/bin/bash
 
-menu=$(printf "Default\nPerformance\nPowersave" | fuzzel --dmenu --lines=3 --width=40)
+menu=$(printf "Balanced\nPerformance\nPowersave" | fuzzel --dmenu --lines=3 --width=40)
 terminal=$(cat ~/.config/hypr/vars/terminal)
 
 case "$menu" in
-    Default) $terminal -e ~/.config/hypr/scripts/powerplan.sh reset ;;
+    Balanced) $terminal -e ~/.config/hypr/scripts/powerplan.sh balanced ;;
     Performance) $terminal -e ~/.config/hypr/scripts/powerplan.sh performance ;;
-    Powersave) $terminal -e ~/.config/hypr/scripts/powerplan.sh powersave ;;
+    Powersave) $terminal -e ~/.config/hypr/scripts/powerplan.sh power-saver ;;
 esac
 
